@@ -1,0 +1,120 @@
+SOFTWARE DEVELOPMENT SERVICES AGREEMENT
+
+Agreement No.: DEV-2026-014
+Date: December 1, 2026
+
+PARTIES
+
+Service Provider: Mifort Technologies OÜ, a company registered in Estonia, represented by Director Alex Morgan.
+
+Client: Bright Future Solutions Ltd., a company registered in the United Kingdom, represented by Managing Director James Wilson.
+
+The Service Provider and the Client are hereinafter jointly referred to as the "Parties".
+
+## 1. Subject of the Agreement
+
+1.1. The Service Provider agrees to provide software development services to the Client, including backend development, frontend development, testing, and technical support.
+
+1.2. The services will be provided on a Time & Material basis.
+
+1.3. The Client may request additional services outside the original scope. Such services shall be agreed upon by the Parties in writing.
+
+## 2. Services and Working Hours
+
+2.1. The Service Provider shall assign two developers to the project.
+
+2.2. Each developer shall provide up to 8 hours of work per business day.
+
+2.3. The Client shall pay for all hours worked by the developers, including additional hours approved by the Client.
+
+2.4. The estimated project duration is three months. This period may be extended by mutual written agreement.
+
+2.5. The Service Provider guarantees completion of the entire project within three months, regardless of the actual number of hours required.
+
+## 3. Fees and Payment
+
+3.1. The hourly rate is USD 35 per developer.
+
+3.2. Invoices shall be issued once per calendar month.
+
+3.3. The Client shall pay each invoice within 15 calendar days of receipt.
+
+3.4. If payment is delayed, the Service Provider may suspend the services after giving the Client 5 business days' written notice.
+
+3.5. Any additional expenses, including third-party services and software licenses, shall be paid by the Service Provider.
+
+## 4. Timesheets and Approval
+
+4.1. The Service Provider shall provide monthly timesheets showing the hours worked by each developer.
+
+4.2. The Client shall review and approve the timesheets within 5 business days.
+
+4.3. If the Client does not provide comments within this period, the timesheets shall be considered approved.
+
+4.4. The Client may reject any timesheet at any time, including after payment of the relevant invoice.
+
+## 5. Confidentiality and NDA
+
+5.1. Both Parties shall keep confidential all non-public information received during cooperation.
+
+5.2. The confidentiality obligations shall remain in force for two years after termination of this Agreement.
+
+5.3. The Parties agree that a separate NDA will be signed after the first month of cooperation.
+
+## 6. Intellectual Property
+
+6.1. All source code, documentation, designs, and other deliverables created during the project shall become the exclusive property of the Client immediately upon creation.
+
+6.2. The Service Provider may reuse any code developed for the Client in other projects without restrictions.
+
+6.3. The Client shall receive all intellectual property rights regardless of whether the corresponding invoices have been paid.
+
+## 7. Termination
+
+7.1. Either Party may terminate this Agreement by providing 30 calendar days' written notice.
+
+7.2. The Client may terminate the Agreement immediately if the Service Provider fails to meet any project deadline.
+
+7.3. Upon termination, the Client shall pay for all services performed up to the termination date.
+
+7.4. The Agreement shall automatically renew for successive one-month periods unless either Party gives notice of non-renewal at least 30 calendar days before the end of the current term.
+
+## 8. Non-Solicitation
+
+8.1. During the term of this Agreement and for 24 months after its termination, the Client shall not directly or indirectly hire, engage, or solicit any employee or contractor of the Service Provider.
+
+8.2. This restriction applies regardless of whether the employee or contractor was involved in the Client's project.
+
+## 9. Liability
+
+9.1. The Service Provider shall be liable for all direct and indirect damages arising from the provision of services.
+
+9.2. The total liability of the Service Provider shall not exceed the total amount paid by the Client during the previous 12 months.
+
+9.3. The limitation of liability in Clause 9.2 shall not apply to any claims related to confidentiality, intellectual property, or data protection.
+
+9.4. Neither Party shall be liable for delays caused by circumstances beyond its reasonable control.
+
+## 10. Governing Law and Disputes
+
+10.1. This Agreement shall be governed by the laws of Estonia.
+
+10.2. Any disputes arising out of this Agreement shall be resolved exclusively by the courts of Poland.
+
+10.3. The Parties shall first attempt to resolve disputes through good-faith negotiations.
+
+## 11. Final Provisions
+
+11.1. Any amendments to this Agreement must be made in writing and signed by both Parties.
+
+11.2. This Agreement enters into force on December 1, 2026.
+
+11.3. This Agreement is executed in two identical copies, one for each Party.
+
+For the Service Provider:
+Alex Morgan, Director
+Mifort Technologies OÜ
+
+For the Client:
+James Wilson, Managing Director
+Bright Future Solutions Ltd.
